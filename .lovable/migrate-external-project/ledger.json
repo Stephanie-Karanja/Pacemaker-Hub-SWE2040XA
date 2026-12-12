@@ -1,0 +1,10 @@
+[
+ {"capability":"code","source":"Flutter app (lib/)","outcome":"rebuilt as TanStack web app","status":"verified","next_action":null},
+ {"capability":"schema","source":"mock repositories","outcome":"Lovable Cloud tables with RLS","status":"verified","next_action":null},
+ {"capability":"records","source":"in-memory mock data only","outcome":"none to migrate; 6 schools seeded","status":"accepted","next_action":"User chooses whether to add sample people"},
+ {"capability":"auth identities","source":"hardcoded mock accounts","outcome":"no real users existed; email/password via Lovable Cloud","status":"verified","next_action":"Create first Super coordinator once email is given"},
+ {"capability":"authorization","source":"role check at login","outcome":"user_roles + RLS + server checks","status":"verified","next_action":null},
+ {"capability":"AI assistant","source":"mock keyword replies","outcome":"Lovable AI plans and chat","status":"verified","next_action":null},
+ {"capability":"assets","source":"assets/images/pacemaker_logo.jpg","outcome":"logo + favicon","status":"verified","next_action":null},
+ {"capability":"secrets/external providers/webhooks/schedules","source":"none found","outcome":"none","status":"verified","next_action":null}
+]
